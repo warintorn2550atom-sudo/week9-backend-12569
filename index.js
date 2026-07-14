@@ -1,0 +1,11 @@
+const express = require('express');
+const app = express('');
+
+app.get('/', () => {
+    return res.send('สวัสดียามเช้า');
+});
+
+const PORT = 3000;
+app.listen(PORT, () => {
+    console.log('Server running at http://localhost:$(PORT)');
+});
